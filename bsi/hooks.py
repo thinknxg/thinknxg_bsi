@@ -279,3 +279,5 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+
+fixtures = [{"dt": "Print Format", "filters": [["name", "in", ['Hire Delivery Note Print', 'Hire Off-Hire Print', 'Sales Invoice Print', 'Rental Contract Payment Receipt', 'Rental Pro Forma Invoice', 'Hire Order Contract', 'Quotation Print']]]}]
